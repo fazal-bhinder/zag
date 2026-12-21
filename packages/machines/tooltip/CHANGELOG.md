@@ -1,5 +1,30 @@
 # @zag-js/tooltip
 
+## 2.0.0-next.8
+
+### Patch Changes
+
+- [#3818](https://github.com/chakra-ui/zag/pull/3818)
+  [`c9a3e29`](https://github.com/chakra-ui/zag/commit/c9a3e29c377492a728051355536243a410fac46f) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix a tooltip snapping back to a previous trigger after
+  a controlled `triggerValue` switches.
+
+  - Fix a tooltip not following its trigger after a controlled `triggerValue` switches while open.
+
+  - Fix non-interactive tooltips blocking clicks on the elements under them.
+
+  - Fix a controlled tooltip opening on its own when the pointer moves to it straight from another open tooltip. It now
+    calls `onOpenChange` and waits for the `open` prop.
+
+- Updated dependencies [[`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4),
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19)]:
+  - @zag-js/dom-query@2.0.0-next.8
+  - @zag-js/utils@2.0.0-next.8
+  - @zag-js/core@2.0.0-next.8
+  - @zag-js/popper@2.0.0-next.8
+  - @zag-js/anatomy@2.0.0-next.8
+  - @zag-js/types@2.0.0-next.8
+
 ## 2.0.0-next.7
 
 ### Patch Changes

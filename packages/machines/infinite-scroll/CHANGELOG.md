@@ -1,5 +1,21 @@
 # @zag-js/infinite-scroll
 
+## 2.0.0-next.8
+
+### Patch Changes
+
+- [#3818](https://github.com/chakra-ui/zag/pull/3818)
+  [`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix the scroll container lookup when a list grows to
+  overflow its container.
+- Updated dependencies [[`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4),
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19)]:
+  - @zag-js/dom-query@2.0.0-next.8
+  - @zag-js/utils@2.0.0-next.8
+  - @zag-js/core@2.0.0-next.8
+  - @zag-js/anatomy@2.0.0-next.8
+  - @zag-js/types@2.0.0-next.8
+
 ## 2.0.0-next.7
 
 ### Patch Changes

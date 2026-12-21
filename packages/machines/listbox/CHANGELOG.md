@@ -1,5 +1,27 @@
 # @zag-js/listbox
 
+## 2.0.0-next.8
+
+### Minor Changes
+
+- [#3818](https://github.com/chakra-ui/zag/pull/3818)
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Set `aria-orientation` so horizontal listboxes are
+  announced correctly.
+
+  - Add `virtualFocus`, on by default. Set it to `false` to move real focus to the highlighted item.
+
+### Patch Changes
+
+- Updated dependencies [[`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4),
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19)]:
+  - @zag-js/dom-query@2.0.0-next.8
+  - @zag-js/utils@2.0.0-next.8
+  - @zag-js/core@2.0.0-next.8
+  - @zag-js/collection@2.0.0-next.8
+  - @zag-js/anatomy@2.0.0-next.8
+  - @zag-js/types@2.0.0-next.8
+
 ## 2.0.0-next.7
 
 ### Patch Changes

@@ -1,5 +1,39 @@
 # @zag-js/combobox
 
+## 2.0.0-next.8
+
+### Patch Changes
+
+- [#3818](https://github.com/chakra-ui/zag/pull/3818)
+  [`368220d`](https://github.com/chakra-ui/zag/commit/368220d7ed1f42632e6f1e9496aa78b98681c4ac) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add `modal` to block outside clicks and lock page
+  scroll while the list is open.
+
+  - Close the list on Android's Back. Set `dismissable: false` to let Back navigate.
+
+  - Keep the highlight on the selected item when the value changes after opening.
+
+  - Fix tapping the trigger, an item or the clear trigger opening the on-screen keyboard. Touch now leaves focus where
+    it is.
+
+  - Fix keys pressed right after opening being lost to the first highlight.
+
+  - Fix a pointer highlight right after opening being replaced by the first highlight.
+
+  - Fix the highlight staying on the selected item after typing; new results highlight the first match.
+
+  - Fix a late focus frame stealing focus from the field the user moved to.
+
+- Updated dependencies [[`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4),
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19)]:
+  - @zag-js/dom-query@2.0.0-next.8
+  - @zag-js/utils@2.0.0-next.8
+  - @zag-js/core@2.0.0-next.8
+  - @zag-js/popper@2.0.0-next.8
+  - @zag-js/collection@2.0.0-next.8
+  - @zag-js/anatomy@2.0.0-next.8
+  - @zag-js/types@2.0.0-next.8
+
 ## 2.0.0-next.7
 
 ### Patch Changes

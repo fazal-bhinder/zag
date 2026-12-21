@@ -2,5 +2,6 @@
 "@zag-js/query-input": patch
 ---
 
-- Fix React `onChange` not firing when the first edit after a value set from code matched the earlier text, like typing
-  the same text again after resetting a controlled query input.
+- Close the suggestion list on Android's Back.
+
+- Fix a late focus frame stealing focus from the field the user moved to.

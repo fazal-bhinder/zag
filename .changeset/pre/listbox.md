@@ -1,5 +1,7 @@
 ---
-"@zag-js/listbox": patch
+"@zag-js/listbox": minor
 ---
 
-- Fix the list showing a focus ring after an item is clicked.
+- Set `aria-orientation` so horizontal listboxes are announced correctly.
+
+- Add `virtualFocus`, on by default. Set it to `false` to move real focus to the highlighted item.

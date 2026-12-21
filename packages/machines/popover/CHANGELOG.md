@@ -1,5 +1,27 @@
 # @zag-js/popover
 
+## 2.0.0-next.8
+
+### Patch Changes
+
+- [#3818](https://github.com/chakra-ui/zag/pull/3818)
+  [`21c69f8`](https://github.com/chakra-ui/zag/commit/21c69f8731cb50b0651933c425dc2a22cf03bf80) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Close the popover on Android's Back. Set
+  `dismissable: false` to let Back navigate.
+
+  - Fix focus falling to the page when the focused element in the popup is removed, hidden, disabled or made inert.
+
+  - Fix the content not following a new trigger after switching triggers while open.
+
+- Updated dependencies [[`1093dd2`](https://github.com/chakra-ui/zag/commit/1093dd2487d3708006c9d02a1317272e8577b7a4),
+  [`9b38f34`](https://github.com/chakra-ui/zag/commit/9b38f341dbb0eebed3e140f1f6c2432a132dcb19)]:
+  - @zag-js/dom-query@2.0.0-next.8
+  - @zag-js/utils@2.0.0-next.8
+  - @zag-js/core@2.0.0-next.8
+  - @zag-js/popper@2.0.0-next.8
+  - @zag-js/anatomy@2.0.0-next.8
+  - @zag-js/types@2.0.0-next.8
+
 ## 2.0.0-next.7
 
 ### Patch Changes
